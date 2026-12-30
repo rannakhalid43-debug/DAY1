@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Plants Make Their Own Food</title>
+<meta name="claude:search" content="A colourful interactive science lesson on photosynthesis for children. It has a labelled plant diagram, a game about what plants need, and a quiz with multiple-choice, fill-in-the-blank, true-or-false and short-answer questions.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e8f6ff;--card:#fff;--ink:#17324d;--leaf:#1f8a4c;--sun:#ffd23f;--water:#1d7fd1;--good:#d5f5dd;--bad:#ffe0dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f2233;--card:#17324a;--ink:#eef7ff;--leaf:#6fdc97;--water:#79c4ff;--good:#1d5434;--bad:#6b302b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f2233;--card:#17324a;--ink:#eef7ff;--leaf:#6fdc97;--water:#79c4ff;--good:#1d5434;--bad:#6b302b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1.1rem/1.55 "Baloo 2","Comic Sans MS",sans-serif}
+main{max-width:44rem;margin:auto;padding:1rem}
+h1,h2,h3{line-height:1.15;font-weight:800;color:var(--leaf)}h1{font-size:2.3rem;margin:.5rem 0}
+section{background:var(--card);border-radius:1.2rem;padding:.6rem 1.2rem 1rem;margin:1rem 0}
+.fun{border:3px dashed var(--sun);border-radius:1rem;padding:.6rem 1rem}
+button,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--water);border-radius:.8rem;padding:.3rem .8rem;margin:.2rem}
+button{cursor:pointer}textarea{width:100%;box-sizing:border-box;margin:0}
+.ok{background:var(--good)}.no{background:var(--bad)}
+.q{margin:1rem 0}svg{width:100%;height:auto;font:800 17px "Baloo 2",sans-serif}
+</style>
+</head>
+<body>
+<main>
+<h1>🌱 How Plants Make Their Own Food</h1>
+<section>
+<h2>🤔 How do plants get their food?</h2>
+<p>You eat roti, rice or fruit. But have you ever seen a plant eat lunch? Make your guess!</p>
+<div id="guess"></div><p id="gmsg" aria-live="polite"></p>
+</section>
+
+<section>
+<h2>🍃 Meet photosynthesis</h2>
+<p>Say it: <b>foto - SIN - tha - sis</b>. “Photo” means light. “Synthesis” means putting things together.</p>
+<p><b>Photosynthesis is how a green plant uses light to make its own food.</b></p>
+<h3>Every plant part has a job</h3>
+<p>🥤 <b>Roots</b> drink water from the soil, a bit like straws.<br>
+🚰 <b>Stem</b> carries the water up to the leaves.<br>
+👨‍🍳 <b>Leaves</b> are the plant’s kitchen. Tiny holes let in a gas from the air called <b>carbon dioxide</b>.<br>
+💚 <b>Chlorophyll</b> is the green stuff in leaves. It catches sunlight.<br>
+☀️ <b>Sunlight</b> gives the energy to do the cooking.</p>
+</section>
+
+<section>
+<h2>🔍 Look inside the plant kitchen</h2>
+<svg viewBox="0 0 400 360" role="img" aria-label="Sunlight and carbon dioxide go into the leaf, water goes up from the roots, sugar is made and oxygen goes out">
+<rect width="400" height="360" rx="18" fill="#cfeeff"/><rect y="270" width="400" height="90" fill="#9a6338"/>
+<circle cx="55" cy="55" r="34" fill="#ffd23f"/>
+<path d="M200 290V110" stroke="#1f8a4c" stroke-width="12"/>
+<path d="M200 180Q120 110 85 175Q130 225 200 180M200 160Q280 90 325 155Q270 210 200 160M200 112Q165 75 200 45Q235 75 200 112" fill="#38b866"/>
+<path d="M200 285l-50 45M200 285l5 60M200 285l55 40" stroke="#f3d9a4" stroke-width="6"/>
+<g stroke-width="5" fill="none"><path d="M80 80l45 60m-2-18l2 18-17-5" stroke="#e58a00"/><path d="M20 220l65-30m-18-2l18 2-10 15" stroke="#555"/><path d="M225 300V215m-10 14l10-14 10 14" stroke="#1d7fd1"/><path d="M315 135l40-55m-18 8l18-8-1 19" stroke="#d6336c"/></g>
+<g fill="#17324d"><text x="10" y="112">Sunlight</text><text x="8" y="245">Carbon dioxide in</text><text x="288" y="55">Oxygen out</text><text x="232" y="245">Water goes up</text><text x="215" y="190">Sugar (food)</text></g>
+<text x="20" y="300" fill="#fff">Roots</text>
+</svg>
+<h3>The magic recipe</h3>
+<p style="text-align:center;font-size:1.25rem">☀️ Sunlight + 💧 Water + 💨 Carbon dioxide<br>⬇️<br>🍬 Sugar (food) + 🫧 Oxygen</p>
+<p>The plant uses the sugar to grow. It lets the <b>oxygen</b> go into the air. People and animals breathe that oxygen. Thank you, plants!</p>
+<p>✋ <b>Act it out:</b> Stretch arms up (catch sunlight), wiggle toes (drink water), breathe in (plants take carbon dioxide), rub tummy (make food), blow out (release oxygen).</p>
+</section>
+
+<section>
+<h2>🌻 A real plant in the sun</h2>
+<p>A young sunflower turns its face to follow the sun across the sky. Its big leaves catch lots of light, so it can make food and grow tall.</p>
+<p>🔬 <b>Try it:</b> Put one bean plant by a sunny window and another in a dark cupboard. Water both. Look after one week. What is different?</p>
+<p class="fun">🌟 <b>Fun fact:</b> Tiny living things in the ocean, too small to see one by one, make about half of Earth’s oxygen!</p>
+</section>
+
+<section>
+<h2>🎒 Game: pack the plant’s bag</h2>
+<p>Tap the things a plant needs to make food and grow.</p>
+<div id="game"></div><p id="score" aria-live="polite">Found 0 of 4</p>
+</section>
+
+<section>
+<h2>🏆 Fun quiz</h2>
+<div id="quiz"></div>
+<h3>Short answers</h3>
+<p>1. What is photosynthesis?</p><textarea rows="2"></textarea>
+<details><summary>See a sample answer</summary>It is how green plants use sunlight, water and carbon dioxide to make their own food.</details>
+<p>2. Why are plants important for people?</p><textarea rows="2"></textarea>
+<details><summary>See a sample answer</summary>Plants give out oxygen that we breathe. They also give us food.</details>
+<p><button id="check">Check my answers</button> <b id="result" aria-live="polite"></b></p>
+</section>
+
+<section>
+<h2>📝 Remember it</h2>
+<p>🌞 Plants make their own food. This is photosynthesis.<br>💧 Roots take in water.<br>🍃 Leaves take in carbon dioxide and catch sunlight.<br>🍬 The plant makes sugar.<br>🫧 The plant gives out oxygen.</p>
+<p><b>Memory trick: “Sun, water, air: food to share!”</b></p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function btn(p,t,f){const b=document.createElement('button');b.textContent=t;b.onclick=()=>f(b);$(p).append(b)}
+['They eat soil','They make it themselves','Someone feeds them'].forEach((t,i)=>btn('guess',t,b=>{b.className=i==1?'ok':'no';$('gmsg').textContent=i==1?'🎉 Yes! Plants are their own chefs.':'Good try! Guess again.'}));
+let found=0;
+[['☀️ Sunlight',1],['🍕 Pizza',0],['💧 Water',1],['📺 TV',0],['💨 Carbon dioxide',1],['🍭 Candy',0],['🪴 Space and soil',1],['👟 Shoes',0]].forEach(([t,y])=>btn('game',t,b=>{if(b.className)return;b.className=y?'ok':'no';found+=y;$('score').textContent=found==4?'🎉 All 4 found! Soil gives roots a home and minerals, but it is not the plant’s food.':(y?'✅ Yes! ':'❌ Not that one. ')+'Found '+found+' of 4'}));
+/* [question, options, correct] */
+const sets=[['Choose one',[
+['What is photosynthesis?',['Plants sleeping','Plants making food','Plants moving'],1],
+['Which part makes most of the food?',['Leaf','Root','Flower'],0],
+['Where does a plant get its energy to make food?',['The moon','Sunlight','The soil'],1],
+['Which gas does a plant take in to make food?',['Oxygen','Steam','Carbon dioxide'],2],
+['Which gas does a plant give out?',['Oxygen','Smoke','Carbon dioxide'],0]]],
+['Fill in the blank',[
+['Plants take in water through their ___.',0],['Leaves look green because of ___.',1],['The food that plants make is ___.',2],['Plants get light from the ___.',3],['Plants release ___ into the air.',4]]],
+['True or false',[
+['Plants make their own food.',['True','False'],0],['Roots catch most of the sunlight.',['True','False'],1],['Plants give out oxygen during photosynthesis.',['True','False'],0]]]];
+const words=['roots','chlorophyll','sugar','Sun','oxygen'],all=[];
+sets.forEach(([title,qs],s)=>{$('quiz').insertAdjacentHTML('beforeend','<h3>'+title+'</h3>'+(s==1?'<p>Word box: sugar, Sun, roots, oxygen, chlorophyll</p>':''));
+qs.forEach((q,n)=>{const fill=s==1,opts=fill?words:q[1],d=document.createElement('div');d.className='q';
+d.innerHTML='<label>'+(n+1)+'. '+q[0]+'<br><select><option value="">Pick an answer</option>'+opts.map((o,i)=>'<option value="'+i+'">'+o+'</option>').join('')+'</select></label> <span></span>';
+$('quiz').append(d);all.push([d,fill?q[1]:q[2]])})});
+$('check').onclick=()=>{let n=0;all.forEach(([d,a])=>{const v=d.querySelector('select').value,ok=v!==''&&+v==a;n+=ok;d.querySelector('span').textContent=ok?'✅':'🔁 Try again'});
+$('result').textContent=n+' out of '+all.length+(n==all.length?' 🌟 Super plant scientist!':' 🌱 Keep growing!')};
+</script>
+</body>
+</html>
